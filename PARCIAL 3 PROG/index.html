@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> TO-DO List para Estudiantes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mis Tareas Pendientes</h1>
+    </header>
+
+    <main>
+        <section id="form-section">
+            <h2>Agregar Nueva Tarea</h2>
+            <form id="task-form">
+                <div class="input-group">
+                    <label for="materia">Materia:</label>
+                    <input type="text" id="materia" name="materia" list="materias-list" required>
+                    <datalist id="materias-list">
+                        <option value="DESARROLLO DEL PENSAMIENTO MATEMÁTICO">
+                        <option value="CONSTRUCCIÓN DE FRASES EN INGLÉS SOBRE CUESTIONES LABORALES">
+                        <option value="APLICACIÓN DE MÉTODOS Y TÉCNICAS DE INSTRUMENTOS">
+                        <option value="PROGRAMACION ESTRUCTURADA">
+                        <option value="SISTEMAS OPERATIVOS">
+                    </datalist>
+                </div>
+
+                <div class="input-group">
+                    <label for="actividad">Actividad/Tarea:</label>
+                    <input type="text" id="actividad" name="actividad" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="fecha">Fecha de Entrega:</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+
+                <button type="submit" id="agregar-btn">Agregar Tarea</button>
+            </form>
+            <p id="error-message" class="error"></p>
+        </section>
+
+        <hr>
+
+        <section id="list-section">
+            <h2>Lista de Tareas</h2>
+            <table id="tasks-table">
+                <thead>
+                    <tr>
+                        <th>N.º</th>
+                        <th>Materia</th>
+                        <th>Actividad</th>
+                        <th>Fecha de Entrega</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="tasks-list">
+                    </tbody>
+            </table>
+            <p id="no-tasks-message">No hay tareas pendientes. ¡Añade una nueva!</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
